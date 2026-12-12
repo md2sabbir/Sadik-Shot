@@ -1,0 +1,8 @@
+{
+  "name": "Mosquito Hunter: M1887 Sleep Guard",
+  "description": "Hilarious cartoon mobile arcade game where you guard a snoring sleeper with an M1887 shotgun or battle a friend in 2P Duel mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
